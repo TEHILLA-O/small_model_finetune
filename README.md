@@ -193,6 +193,10 @@ tests/              unit tests for the metrics
 - The published comparison uses SST-2 validation, not the hidden GLUE test set.
 - There is no CI workflow yet.
 
+## Licence
+
+MIT. See [LICENSE](LICENSE).
+
 ## Author
 
 Tehilla Obanor. Portfolio: https://cv.omnitest.dev/
